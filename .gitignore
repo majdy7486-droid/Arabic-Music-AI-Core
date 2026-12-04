@@ -1,0 +1,14 @@
+# .gitignore
+
+.venv/
+__pycache__/
+*.py[cod]
+.arabic-music-data/
+android/.gradle/
+android/local.properties
+android/app/build/
+*.keystore
+*.jks
+.env
+.env.*
+!.env.example
