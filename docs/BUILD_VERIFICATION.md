@@ -2,12 +2,11 @@
 
 Status: **NOT VERIFIED**.
 
-- GitHub repository contents were inspected; initial baseline had a README only.
-- Files in the foundation commit have not been executed in a local environment by the repository-writing tool.
-- Backend tests: not run here.
-- Android Gradle build: not run here; wrapper JAR is absent.
-- APK: not produced or included.
-- Android emulator/device install: not performed.
+- Repository baseline and current files were written to GitHub; the file-writing tool cannot execute commands.
+- Backend tests, including the project/audio API tests, have **not** been run here.
+- Android Gradle build has not been run; the Gradle wrapper JAR is absent.
+- APK: not produced or included; device/emulator install not performed.
 - GPU/model generation: not tested; no model/weights are bundled and generation explicitly reports unavailable.
+- The backend's SQLite project and PCM-WAV upload code is implemented but requires local execution of `pytest` and manual API smoke testing.
 
-After running verification, replace this report with exact environment versions, commands, results, artifact hashes, and unresolved failures. Do not convert an unrun check into a pass.
+After running verification, record exact environment versions, commands, results, artifact hashes, and unresolved failures. Do not convert an unrun check into a pass.

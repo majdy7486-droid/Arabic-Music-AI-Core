@@ -1,21 +1,8 @@
-# Phase 01–02 implementation snapshot
+# Build Report — Current Increment
 
-## Deliverables
+Implemented in this increment:
+- SQLite-backed local project create/list/read APIs.
+- Bounded PCM-WAV upload (25 MiB), server-generated storage keys, format validation through the WAV parser, SHA-256 recording, measured report, project-scoped asset listing, and download.
+- Tests for persistence, valid upload/analysis/download, malformed/unsupported files, and project-scope mismatch.
 
-- Initial requirements, architecture, API boundary, security principles, and staged roadmap.
-- Repository audit: the initial repository contained only a short README and GitHub metadata; no application, tests, models, or build system were present.
-- Minimal FastAPI foundation and deterministic plan parser, with unsupported generation explicitly rejected.
-- PCM WAV analysis using Python's standard library.
-- Native Android Compose starter project configuration.
-
-## Verification status
-
-The repository write tool can commit files but does not execute commands. Tests and Android build have therefore **not been run in this environment**. Use `pytest` locally and Android Studio/Gradle to verify. No APK is included or claimed. The model integration and generated-audio end-to-end acceptance criteria are not met.
-
-## Risks / next steps
-
-1. Run backend tests and resolve environment-specific issues.
-2. Add database migrations and ownership-enforced project persistence before multi-user use.
-3. Implement secure auth, storage limits, and background worker before exposing endpoints publicly.
-4. Check current ACE-Step and Demucs licenses/compatibility, then implement an adapter only against verified upstream APIs.
-5. Add Android Gradle wrapper from a trusted Gradle installation and verify debug APK on emulator/device.
+Not verified in this environment: `pytest`, startup/API execution, Android build, APK installation, external GPU/model inference. The current backend is single-user local-development only and has no authentication; project IDs are not an authorization boundary. Do not expose it publicly.
